@@ -1,0 +1,6 @@
+{
+  "alert_confidence_min": 0.6,
+  "camera_event_max_age_seconds": 300,
+  "model_timeout_ms": 2000,
+  "health_check_timeout_seconds": 5
+}
