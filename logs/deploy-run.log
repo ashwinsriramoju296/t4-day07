@@ -1,0 +1,22 @@
+python3 deploy/deploy.py deploy
+== install ==
+creating venv at .venv
+pip install -r requirements.txt
+install: OK
+== config-check ==
+sites: 3
+  - SITE-A (2 cameras)
+  - SITE-B (2 cameras)
+  - SITE-C (1 cameras)
+thresholds: alert_confidence_min=0.6
+config-check: OK
+== start ==
+started camera-feed pid=25252 port=8101
+started shift-log pid=25253 port=8102
+started model-endpoint pid=25254 port=8103
+start: OK
+== health ==
+camera-feed http://127.0.0.1:8101/health -> 200 {'status': 'ok', 'service': 'camera-feed', 'events': 0, 'uptime_s': 0.3}
+shift-log http://127.0.0.1:8102/health -> 200 {'status': 'ok', 'service': 'shift-log', 'shifts': 0, 'uptime_s': 0.3}
+model-endpoint http://127.0.0.1:8103/health -> 200 {'status': 'ok', 'service': 'model-endpoint', 'uptime_s': 0.4}
+health: OK

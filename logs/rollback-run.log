@@ -1,0 +1,7 @@
+bash rollback.sh
+== rollback ==
+stopped camera-feed pid=25252
+stopped shift-log pid=25253
+stopped model-endpoint pid=25254
+removed .runtime
+rollback: OK

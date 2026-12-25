@@ -1,0 +1,10 @@
+{
+  "ts": "20261225T184628Z",
+  "event_id": "EVT-20261225T184628Z",
+  "site_id": "SITE-A",
+  "camera_id": "CAM-A1",
+  "kind": "spill",
+  "score": 0.92,
+  "reason": "kind=spill base_score=0.92 threshold=0.60",
+  "shift_id": "SH-20261225T184628Z"
+}
